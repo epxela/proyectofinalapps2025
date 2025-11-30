@@ -5,6 +5,11 @@
 #### Carnet: 202302368
 
 ---
+# Nota importante de uso
+
+La aplicación esta publica en internet para pruebas, se puede probar la apk descargandola desde este enlace.
+
+http://podcast502.com/numeros/app-debug.apk
 
 # User App – Ionic Angular
 
