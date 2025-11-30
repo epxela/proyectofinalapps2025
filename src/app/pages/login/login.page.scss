@@ -1,0 +1,32 @@
+.login-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.logo-section {
+  text-align: center;
+  margin-bottom: 2rem;
+
+  ion-icon {
+    font-size: 100px;
+    color: var(--ion-color-primary);
+  }
+
+  h1 {
+    margin-top: 1rem;
+    color: var(--ion-color-primary);
+  }
+}
+
+ion-item {
+  margin-bottom: 1rem;
+  --border-radius: 8px;
+}
+
+ion-button {
+  margin-top: 0.5rem;
+}

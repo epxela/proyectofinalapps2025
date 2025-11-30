@@ -1,0 +1,79 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/login"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Registro</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <div class="register-container">
+    <div class="logo-section">
+      <ion-icon name="person-add-outline" size="large"></ion-icon>
+      <h1>Crear Cuenta</h1>
+    </div>
+
+    <form (ngSubmit)="onRegister()">
+      <ion-item>
+        <ion-input
+          label="Nombre"
+          labelPlacement="floating"
+          type="text"
+          [(ngModel)]="name"
+          name="name"
+          placeholder="Tu nombre"
+          required
+        ></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-input
+          label="Email"
+          labelPlacement="floating"
+          type="email"
+          [(ngModel)]="email"
+          name="email"
+          placeholder="tu@email.com"
+          required
+        ></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-input
+          label="Contraseña"
+          labelPlacement="floating"
+          type="password"
+          [(ngModel)]="password"
+          name="password"
+          placeholder="********"
+          required
+        ></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-input
+          label="Confirmar Contraseña"
+          labelPlacement="floating"
+          type="password"
+          [(ngModel)]="confirmPassword"
+          name="confirmPassword"
+          placeholder="********"
+          required
+        ></ion-input>
+      </ion-item>
+
+      <ion-button expand="block" type="submit" class="ion-margin-top">
+        Registrarse
+      </ion-button>
+
+      <ion-button expand="block" fill="clear" (click)="goToLogin()">
+        ¿Ya tienes cuenta? Inicia sesión
+      </ion-button>
+    </form>
+
+    <ion-text color="danger" *ngIf="errorMessage">
+      <p class="ion-text-center">{{ errorMessage }}</p>
+    </ion-text>
+  </div>
+</ion-content>

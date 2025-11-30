@@ -1,0 +1,11 @@
+{
+  "/api": {
+    "target": "https://api.franciscorojas.net/api",
+    "secure": true,
+    "changeOrigin": true,
+    "logLevel": "debug",
+    "pathRewrite": {
+      "^/api": ""
+    }
+  }
+}
